@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Build / deps (if you add tooling later)
+node_modules/
+vendor/
+*.log
+
+# Local WordPress artifacts (the theme repo should contain ONLY the theme)
+wp-config.php
+wp-content/uploads/
+*.sql
+
+# Packaged zips
+*.zip
